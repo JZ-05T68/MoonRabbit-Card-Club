@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 184" stroke-linejoin="round" stroke-linecap="round">
+  <title>月兔奇牌社</title>
+  <defs>
+    <linearGradient id="cream" x2="0" y2="1">
+      <stop stop-color="#fffef2"/><stop offset=".52" stop-color="#fff3cf"/><stop offset="1" stop-color="#ffcf7e"/>
+    </linearGradient>
+    <linearGradient id="orange" x2=".18" y2="1">
+      <stop stop-color="#ffec85"/><stop offset=".55" stop-color="#ffbc39"/><stop offset="1" stop-color="#ff8b2b"/>
+    </linearGradient>
+    <path id="spark" d="M0 -14 Q2 -2 11 0 Q2 2 0 14 Q-2 2 -11 0 Q-2 -2 0 -14"/>
+    <g id="first" fill-rule="evenodd">
+      <path transform="translate(25 43) rotate(-8 50 50) scale(1.08)" d="M18 3L93 2 94 86Q94 104 63 102L57 86 73 85 73 71 35 72Q32 92 20 104L2 93Q18 79 18 45Z
+        M38 18L38 30 73 29 73 17Z M38 44L37 56 73 56 73 44Z"/>
+      <path transform="translate(129 36) rotate(3 50 50)" d="M7 30Q24 17 31 0L53 2 49 9 80 8 86 15 71 31 95 30 95 65 70 65 70 85 Q72 90 86 87L88 77 104 82Q105 105 83 104L65 104Q52 104 52 92L52 66 50 66Q44 96 11 108L0 93Q26 85 31 66L11 67 11 36Z
+        M42 22L33 32 50 32 59 21Z M29 45L29 53 36 53 38 45Z M57 44L55 52 77 52 77 44Z"/>
+      <path transform="translate(129 36) rotate(3 50 50)" d="M72 72L81 65 93 74 85 83Z"/>
+    </g>
+    <g id="tail" fill-rule="evenodd">
+      <path transform="translate(227 37) rotate(-5 50 50)" d="M9 9L40 8 41 0 61 1 60 8 92 7 92 21 69 21 Q79 28 97 30 L89 43 Q61 38 51 26 Q41 38 13 44 L5 31 Q25 29 33 22 L10 23Z
+       M2 46L98 43 99 58 88 58 88 90 Q88 102 62 101L57 87 69 87 69 58 2 61Z
+       M12 65L61 63 60 93 29 94 29 99 13 99Z M28 75L28 83 44 82 44 75Z"/>
+      <path transform="translate(337 34) rotate(2 50 50)" d="M5 7L20 6 20 36 24 36 24 1 37 1 36 36 40 36 40 50 20 50 20 58 38 57 39 100 24 101 24 71 19 71 Q18 90 12 101L0 92 Q6 76 5 7Z
+       M43 11L56 11 60 0 79 2 74 10 97 9 97 57 68 58 66 63 79 62 80 67 101 66 101 81 80 81 80 101 63 101 63 82 41 83 41 69 52 68 45 64 51 58 43 59Z
+       M56 22L56 29 64 29 64 22Z M76 22L76 28 84 28 84 21Z M56 39L56 46 63 46 64 39Z M76 39L75 46 84 45 84 38Z"/>
+      <path transform="translate(451 42) rotate(8 50 50) scale(1.06)" d="M12 4L30 0 36 16 17 19Z M3 23L39 20 46 29 34 48 51 61 41 74 34 68 35 102 16 103 16 67 7 75 -2 58Q15 47 23 37L3 38Z
+         M45 32L62 31 61 3 82 1 81 30 99 29 100 46 81 47 81 81 104 80 104 98 41 100 41 83 62 82 62 48 45 49Z"/>
+    </g>
+    <g id="words"><use xlink:href="#first"/><use xlink:href="#tail"/></g>
+  </defs>
+  <g fill="#34123f" stroke="#34123f">
+    <use xlink:href="#words" transform="translate(1 9)" stroke-width="18"/>
+    <use xlink:href="#words" stroke-width="18"/>
+  </g>
+  <use xlink:href="#words" transform="translate(0 5)" fill="#a34834" stroke="#a34834" stroke-width="4"/>
+  <use xlink:href="#words" transform="translate(0 2)" fill="#f68830" stroke="#ffab3d" stroke-width="2"/>
+  <use xlink:href="#first" fill="url(#orange)" stroke="#fff1a6" stroke-width="1.5"/>
+  <use xlink:href="#tail" fill="url(#cream)" stroke="#fff5cd" stroke-width="1.6"/>
+  <g transform="translate(176 41) rotate(9)" stroke="#371635" stroke-width="6">
+    <path fill="#fff2ce" d="M-8 1Q-31 -24 -21 -32 Q-13 -39 -3 -9Q1 -42 13 -36Q27 -30 7 1Z"/>
+    <path stroke="#ffa699" stroke-width="5" d="M-16 -24L-10 -11M11 -26L6 -13"/>
+  </g>
+  <g fill="#ffcb5a"><use xlink:href="#spark" transform="translate(17 42) rotate(-8) scale(1.15)"/><use xlink:href="#spark" transform="translate(568 35) scale(1.25)"/><use xlink:href="#spark" transform="translate(323 13) scale(.68)"/><use xlink:href="#spark" transform="translate(207 137) scale(.85)"/></g>
+  <g fill="#fff1be"><use xlink:href="#spark" transform="translate(583 64) scale(.65)"/><use xlink:href="#spark" transform="translate(109 21) scale(.6)"/><use xlink:href="#spark" transform="translate(35 162) scale(.55)"/></g>
+</svg>
